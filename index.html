@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متحف الحضارة المصرية الرقمية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Cinzel:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="loader"><div class="ankh"></div><p>جاري إحياء التاريخ...</p></div>
+    <div id="scroll-progress"></div>
+    <div class="particles" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#home">EGYPT MUSEUM</a>
+      <nav>
+        <a href="#about">عن مصر</a>
+        <a href="#timeline">الخط الزمني</a>
+        <a href="#artifacts">القطع الأثرية</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="developer.html">المطور</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero reveal" data-parallax>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Kheops-Pyramid.jpg" alt="أهرامات الجيزة" class="hero-bg" />
+        <div class="overlay"></div>
+        <div class="hero-content glass">
+          <h1>رحلة سينمائية في قلب الحضارة المصرية</h1>
+          <p>
+            استكشف آلاف السنين من الإبداع الإنساني عبر المتاحف والآثار والقطع
+            النادرة في تجربة رقمية غامرة.
+          </p>
+          <a href="#about" class="btn">ابدأ الجولة</a>
+        </div>
+      </section>
+
+      <section id="about" class="content-section reveal">
+        <h2>عن الحضارة المصرية القديمة</h2>
+        <div class="split">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Luxor_Temple_courtyard.jpg" alt="معبد الأقصر" class="tilt" />
+          <p>
+            نشأت الحضارة المصرية على ضفاف النيل، حيث تحولت الزراعة إلى دولة قوية
+            ذات نظم إدارية وهندسية مذهلة. تميز المصريون القدماء في الطب والفلك
+            والعمارة الجنائزية والكتابة الهيروغليفية، وتركوا إرثًا إنسانيًا لا يزال
+            مصدر إلهام للعالم بأسره.
+          </p>
+        </div>
+      </section>
+
+      <section id="timeline" class="content-section reveal">
+        <h2>الخط الزمني التاريخي</h2>
+        <div class="timeline">
+          <article><h3>٣١٠٠ ق.م</h3><p>توحيد القطرين على يد الملك نارمر وبداية الأسرات.</p></article>
+          <article><h3>٢٦٠٠ ق.م</h3><p>بناء الأهرامات الكبرى في الجيزة خلال الدولة القديمة.</p></article>
+          <article><h3>١٥٥٠ ق.م</h3><p>بداية الدولة الحديثة وازدهار الفن العسكري والديني.</p></article>
+          <article><h3>١٣٣٢ ق.م</h3><p>حكم الملك توت عنخ آمون وظهور كنوزه الشهيرة.</p></article>
+          <article><h3>٣٣٢ ق.م</h3><p>العصر البطلمي وتفاعل الثقافة المصرية مع اليونانية.</p></article>
+        </div>
+      </section>
+
+      <section id="giza" class="place reveal">
+        <h2>أهرامات الجيزة</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg" alt="هضبة الجيزة" class="zoom" />
+        <p>تعد الأهرامات الثلاثة أعظم إنجاز هندسي في العالم القديم، وتُظهر دقة تنظيمية مذهلة في البناء والقياس.</p>
+      </section>
+
+      <section id="gem" class="place reveal">
+        <h2>المتحف المصري الكبير</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Grand_Egyptian_Museum_2022.jpg" alt="المتحف المصري الكبير" class="zoom" />
+        <p>أحد أكبر متاحف العالم المخصصة لحضارة واحدة، ويضم مجموعات ضخمة من آثار مصر القديمة ضمن عرض تفاعلي حديث.</p>
+      </section>
+
+      <section id="citadel" class="place reveal"><h2>قلعة صلاح الدين</h2><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cairo_Citadel_2.jpg" alt="قلعة صلاح الدين" class="zoom" /><p>تُشرف القلعة على القاهرة التاريخية وتشهد على تطور العمارة العسكرية الإسلامية في مصر.</p></section>
+      <section id="grm" class="place reveal"><h2>المتحف اليوناني الروماني</h2><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Greco-Roman_Museum%2C_Alexandria.jpg" alt="المتحف اليوناني الروماني" class="zoom" /><p>يبرز تلاقي الحضارات في الإسكندرية عبر تماثيل ومخطوطات وآثار بطلمية ورومانية فريدة.</p></section>
+      <section id="church" class="place reveal"><h2>الكنيسة المعلقة</h2><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Hanging_Church_Cairo.jpg" alt="الكنيسة المعلقة" class="zoom" /><p>أحد أقدم معالم مصر القبطية، وتتميز بهندسة خشبية وزخارف أيقونية ذات قيمة تاريخية عالية.</p></section>
+      <section id="azhar" class="place reveal"><h2>جامع الأزهر</h2><img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Al-Azhar_Mosque_Cairo.jpg" alt="الأزهر الشريف" class="zoom" /><p>منارة للعلم والدين منذ أكثر من ألف عام، ويمثل قلب القاهرة الفاطمية وروحها الثقافية.</p></section>
+      <section id="luxor" class="place reveal"><h2>الأقصر</h2><img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Karnak_temple.jpg" alt="معبد الكرنك" class="zoom" /><p>مدينة المعابد الكبرى ووادي الملوك، حيث تتجلى أبهى مراحل الفن الديني والجنائزي.</p></section>
+      <section id="aswan" class="place reveal"><h2>أسوان</h2><img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Philae_Temple.jpg" alt="معبد فيلة" class="zoom" /><p>بوابة الجنوب المصري ومركز حضاري يجمع بين النيل والمعابد النوبية والطبيعة الساحرة.</p></section>
+      <section id="alamein" class="place reveal"><h2>متحف العلمين الحربي</h2><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/El_Alamein_War_Museum.jpg" alt="متحف العلمين" class="zoom" /><p>يوثق واحدة من أهم معارك الحرب العالمية الثانية ويعرض مقتنيات عسكرية ووثائق تاريخية.</p></section>
+
+      <section id="artifacts" class="content-section reveal">
+        <h2>أهم 20 قطعة أثرية</h2>
+        <div class="artifact-grid" id="artifactGrid"></div>
+      </section>
+
+      <section class="spotlight reveal">
+        <h2>قطعة مميزة: قناع توت عنخ آمون</h2>
+        <div class="split">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Tutankhamun_Mask.jpg" alt="قناع توت عنخ آمون" class="tilt" />
+          <p>
+            يعد هذا القناع الذهبي أحد أعظم رموز الفن المصري القديم. صُنع بدقة فائقة
+            من الذهب والأحجار شبه الكريمة ليحفظ ملامح الملك الشاب خالدًا عبر الزمن.
+          </p>
+        </div>
+      </section>
+
+      <section class="quote reveal">
+        <blockquote>
+          "من يعرف سر النيل يفهم سر الخلود في الحضارة المصرية."
+        </blockquote>
+      </section>
+
+      <section class="content-section reveal" id="preview">
+        <h2>لمحات من المعرض</h2>
+        <div class="preview-grid">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Egyptian_Museum_Cairo.jpg" alt="المتحف المصري" class="zoom" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Abu_Simbel%2C_Ramesses_Temple%2C_Egypt%2C_Oct_2004.jpg" alt="أبو سمبل" class="zoom" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Valley_of_the_Kings.jpg" alt="وادي الملوك" class="zoom" />
+        </div>
+        <a class="btn" href="gallery.html">زيارة صفحة المعرض</a>
+      </section>
+
+      <section id="contact" class="content-section reveal">
+        <h2>تواصل معنا</h2>
+        <p>للاستفسارات التعليمية والتعاون الثقافي: museum.egypt@example.com</p>
+        <div class="counters">
+          <div><span data-count="7000">0</span><p>سنة حضارة</p></div>
+          <div><span data-count="20">0</span><p>قطعة مميزة</p></div>
+          <div><span data-count="3">0</span><p>صفحات تفاعلية</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 المتحف الرقمي للحضارة المصرية - تجربة سينمائية تفاعلية.</p>
+    </footer>
+
+    <div id="artifactModal" class="modal" aria-hidden="true">
+      <div class="modal-content glass">
+        <button id="closeModal" aria-label="إغلاق">×</button>
+        <img id="modalImage" src="" alt="" />
+        <h3 id="modalTitle"></h3>
+        <p id="modalDetails"></p>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

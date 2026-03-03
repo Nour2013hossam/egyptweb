@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>معرض الحضارة المصرية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cinzel:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="scroll-progress"></div>
+    <header class="site-header sticky">
+      <a class="logo" href="index.html">EGYPT MUSEUM</a>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="developer.html">المطور</a>
+      </nav>
+    </header>
+
+    <main class="gallery-page">
+      <section class="content-section reveal">
+        <h1>المعرض الرقمي</h1>
+        <p>استكشف الصور عبر تصنيف المتاحف والمعالم والقطع الأثرية.</p>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="museum">متاحف</button>
+          <button class="filter-btn" data-filter="monument">معالم</button>
+          <button class="filter-btn" data-filter="artifact">آثار</button>
+        </div>
+        <div class="masonry" id="galleryGrid">
+          <img data-category="museum" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Egyptian_Museum_Cairo.jpg" alt="المتحف المصري" />
+          <img data-category="museum" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Grand_Egyptian_Museum_2022.jpg" alt="المتحف المصري الكبير" />
+          <img data-category="monument" src="https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg" alt="الأهرامات" />
+          <img data-category="monument" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Karnak_temple.jpg" alt="الكرنك" />
+          <img data-category="artifact" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Tutankhamun_Mask.jpg" alt="قناع توت" />
+          <img data-category="artifact" src="https://upload.wikimedia.org/wikipedia/commons/2/26/Rosetta_Stone.JPG" alt="حجر رشيد" />
+          <img data-category="artifact" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Nofretete_Neues_Museum.jpg" alt="نفرتيتي" />
+          <img data-category="monument" src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Abu_Simbel%2C_Ramesses_Temple%2C_Egypt%2C_Oct_2004.jpg" alt="أبو سمبل" />
+          <img data-category="museum" src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Greco-Roman_Museum%2C_Alexandria.jpg" alt="اليوناني الروماني" />
+        </div>
+      </section>
+    </main>
+
+    <div id="lightbox" class="modal" aria-hidden="true">
+      <div class="modal-content glass lightbox-box">
+        <button id="closeLightbox">×</button>
+        <img id="lightboxImage" src="" alt="" />
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
