@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المعرض | Egypt Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="gallery">
+  <div id="scroll-progress"></div>
+  <header class="navbar sticky">
+    <a class="logo" href="index.html">Egypt Legacy</a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="developer.html">المطور</a>
+    </nav>
+  </header>
+
+  <main class="content-section reveal gallery-page">
+    <h1>معرض مصر السينمائي</h1>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="museums">متاحف</button>
+      <button class="filter-btn" data-filter="monuments">معالم</button>
+      <button class="filter-btn" data-filter="artifacts">قطع أثرية</button>
+    </div>
+    <div id="gallery-grid" class="masonry-grid"></div>
+  </main>
+
+  <div id="lightbox" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-lightbox" aria-label="إغلاق">×</button>
+      <img id="lightbox-image" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer><p>استكشف المزيد من كنوز الحضارة المصرية.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
