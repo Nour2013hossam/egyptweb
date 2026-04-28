@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at 20% 0%, #163066 0%, #050917 45%, #000 100%);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.4);
+  color: #fff;
+}
+
+.glass-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  backdrop-filter: blur(18px);
+}
+
+.section-title {
+  @apply text-3xl md:text-5xl font-bold text-gold;
+}
+
+.reveal-line {
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.8), transparent);
+  height: 1px;
+}
