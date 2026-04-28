@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #1d2c63 0%, #090f24 35%, #05070f 70%);
+  min-height: 100vh;
+}
+
+.glass {
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.section-wrap {
+  @apply mx-auto w-[min(1200px,92vw)] rounded-3xl border border-white/10 bg-white/[0.03] p-8 md:p-12;
+}
+
+.gold-text {
+  background: linear-gradient(90deg, #f6e4a3, #d4af37, #fff1c4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
