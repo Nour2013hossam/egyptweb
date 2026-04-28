@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: radial-gradient(circle at top, #152e63, #02040a 55%);
+  color: #f8f6f2;
+  font-family: "Tajawal", "Cairo", system-ui, sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 255, 255, 0.03)
+  );
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  backdrop-filter: blur(16px);
+}
+
+.gold-text {
+  background: linear-gradient(120deg, #f4d572, #d4af37, #fff4d2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
